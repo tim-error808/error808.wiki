@@ -1,12 +1,4 @@
-> Dobrodošli na Programsko-inzenjerstvo wiki!
->
-> U nastavku se nalazi predložak dokumentacije pisane u Wiki. 
->
-> Izmijenite predložak tako da odgovara vašim zadacima.
-> Napomen: Važno je da svi formalni elementi predloška ostanu prisutni. Time osiguravamo dosljednost u prezentaciji i ocjenjivanju svih timova, a ujedno i lakše praćenje napretka.
-> 
-
-# Programsko inženjerstvo ak.god 2024./2025
+# Programsko inženjerstvo ak.god 2025./2026.
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
 # Naziv projekta
@@ -15,6 +7,19 @@
 ##### Ime tima: error808
 
 ##### Nastavnik: Vlado Sruk
+
+#### Članovi tima:
+* Marko Bošnjak - Backend
+* Marin Čikotić - Fullstack
+* Frane Ćevid - Baze podataka
+* Toni Kapučija - Testiranje
+* Niko Knežević - Voditelj
+* Mihael Rošić - Frontend
+* Ivan Žalac - DevOps
+
+[Poveznica na GitHub projekta:](https://github.com/tim-error808/error808)
+
+
 
 
 
