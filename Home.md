@@ -17,7 +17,8 @@
 * Mihael Rošić - Frontend
 * Ivan Žalac - DevOps
 
-[Poveznica na GitHub projekta:](https://github.com/tim-error808/error808)
+####Poveznica na GitHub projekta:
+[https://github.com/tim-error808/error808](https://github.com/tim-error808/error808)
 
 
 
