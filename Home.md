@@ -3,10 +3,10 @@
 ## Fakultet elektrotehnike i računarstva
 # Naziv projekta
 
-##### Tim: <TG04.3>
-##### Ime tima: error808
+#### Tim: <TG04.3>
+#### Ime tima: error808
 
-##### Nastavnik: Vlado Sruk
+#### Nastavnik: Vlado Sruk
 
 #### Članovi tima:
 * Marko Bošnjak - Backend
