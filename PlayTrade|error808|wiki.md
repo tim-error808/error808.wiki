@@ -11,8 +11,8 @@
 ## Fakultet elektrotehnike i računarstva
 # Naziv projekta
 
-##### Tim: <TG07.1>
-##### Ime tima
+##### Tim: <TG04.3>
+##### Ime tima: error808
 
 ##### Nastavnik: Vlado Sruk
 
