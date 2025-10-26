@@ -16,7 +16,13 @@ TO DO
 > * odluka o korištenim tehnologijama
 > * detaljniji opis uloga i prvih zadatka
 > * stvaranje PowerPoint prezentacije za predstavljanje projekta
-
+3. sastanak
+* Datum: 26. listopada 2025.
+* Prisustvovali: Niko Knežević, Ivan Žalac
+* Teme sastanka:
+> * detaljno raspisivanje svih zahtjeva i funkcionalnosti koje treba pokriti projekt
+> * dogovor oko daljnjih aktivnosti s ostatkom tima
+> * dogovor oko načina daljnjih doprinosa na projektu
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
