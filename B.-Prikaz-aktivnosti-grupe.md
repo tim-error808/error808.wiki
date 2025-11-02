@@ -23,6 +23,20 @@ TO DO
 > * detaljno raspisivanje svih zahtjeva i funkcionalnosti koje treba pokriti projekt
 > * dogovor oko daljnjih aktivnosti s ostatkom tima
 > * dogovor oko načina daljnjih doprinosa na projektu
+4. sastanak
+* Datum: 1. studenog 2025.
+* Prisustvovali: Marko Bošnjak, Marin Čikotić, Frane Ćevid, Toni Kapučija, Niko Knežević, Mihael Rošić, Ivan Žalac
+* Teme sastanka:
+> * osvrt na do sad napravljene stvari
+> * usporedba napravljenog s očekivanim ciljevima
+> * razgovor o detaljima implementacije
+> * podjela poslova među članovima grupe
+5. sastanak
+* Datum: 2. studenog 2025.
+* Prisustvovali: Mihael Rošić, Ivan Žalac
+* Teme sastanka:
+> * dogovor oko izgleda korisničkog sučelja
+> * raspisivanje prvih zahtjeva
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
