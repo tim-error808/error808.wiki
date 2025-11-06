@@ -11,4 +11,4 @@
 |  B.2 | Dodane informacije o sastancima  |Niko Knežević| 6.11.2025. |
 |  B.3 | Napravljena i ažurirana tablica aktivnosti  |Niko Knežević| 6.11.2025. |
 |  B.4 | Napravljena i ažurirana tablica plana rada  |Niko Knežević| 6.11.2025. |
-
+|  2.2 | Ažurirani podatci o dionicima  |Niko Knežević| 6.11.2025. |
