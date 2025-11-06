@@ -54,13 +54,17 @@ TO DO
 | Nabrajanje funkcijskih zahtjeva | 28.10.2025. | Niko Knežević | Odrađeno |
 | Planiranje dizajna | 28.10.2025. | Mihael Rošić | Odrađeno |
 | Sekvencijski dijagrami | 9.11.2025. | Niko Knežević | Nije još Odrađeno |
+| Izrada osnove baze podataka sustava | 9.11.2025. | Frane Ćevid | Odrađeno |
 | Priprema za prezentiranje napretka | 11.11.2025. | Cijeli tim | Nije još odrađeno |
 | Izrada početne stranice | 9.11.2025. | Mihael Rošić | Odrađeno |
 | Spajanje s bazom podataka | 14.11.2024. | Marko Bošnjak, Frane Ćevid | Nije još odrađeno |
 | Dodavanje lokacije korisnika | 9.1.2025. | Mihael Rošić | Odrađeno |
 | Razvoj registracije korisnika | 14.11.2025. | Marko Bošnjak | Nije još odrađeno |
+| Testiranje osnovne verzije sustava| 14.11.2025. | Toni Kapučija | Nije još odrađeno |
+| Postavljanje aplikacije na poslužitelj | 11.11.2025. | Ivan Žalac, Marko Bošnjak | Nije još odrađeno |
 | Kreiranje sustava za objave društvenih igara | nedefinirano | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
 | Moderatorski sustav | nedefinirano | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
+| Uspostava sustava autentifikacije | 14.11.2025. | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
 | Testiranje alfa verzije aplikacije | nedefinirano | Cijeli tim | Nije još odrađeno |
 | Implementacija osnovnih funkcionalnosti alfa verzije | nedefinirano| Cijeli tim | Nije još odrađeno |
 | Implementacija sustava za pretragu objava po filterima | nedefinirano | Marko Bošnjak | Nije još odrađeno |
