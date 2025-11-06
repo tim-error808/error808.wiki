@@ -101,7 +101,7 @@ TO DO
 | Izrada aplikacije | 4 | 1 | 0 | 0 | 0 | 5 | 1 |
 | Izrada baze podataka | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
 | Spajanje s bazom podataka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
+| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 
