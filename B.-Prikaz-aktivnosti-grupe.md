@@ -57,7 +57,7 @@ TO DO
 | Izrada osnove baze podataka sustava | 9.11.2025. | Frane Ćevid | Odrađeno |
 | Priprema za prezentiranje napretka | 11.11.2025. | Cijeli tim | Nije još odrađeno |
 | Izrada početne stranice | 9.11.2025. | Mihael Rošić | Odrađeno |
-| Spajanje s bazom podataka | 14.11.2024. | Marko Bošnjak, Frane Ćevid | Nije još odrađeno |
+| Spajanje s bazom podataka | 14.11.2025. | Marko Bošnjak, Frane Ćevid | Nije još odrađeno |
 | Dodavanje lokacije korisnika | 9.1.2025. | Mihael Rošić | Odrađeno |
 | Razvoj registracije korisnika | 14.11.2025. | Marko Bošnjak | Nije još odrađeno |
 | Testiranje osnovne verzije sustava| 14.11.2025. | Toni Kapučija | Nije još odrađeno |
@@ -101,7 +101,7 @@ TO DO
 | Izrada aplikacije | 4 | 1 | 0 | 0 | 0 | 5 | 1 |
 | Izrada baze podataka | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
 | Spajanje s bazom podataka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | Dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 
