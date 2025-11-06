@@ -53,37 +53,35 @@ TO DO
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
+| aktivnosti | Marko Bošnjak | Marin Čikotić | Frane Ćevid | Toni Kapučija | Niko Knežević | Mihael Rošić | Ivan Žalac |
+|-------------|-------------|-----------|-------------|------------|-------------|---------------|--------------|
+| Upravljanje projektom | 0 | 0 | 0 | 1 | 5 | 2 | 1 |
+| Opis projektnog zadatka | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
+| Funkcionalni zahtjevi | 1 | 1 | 1 | 1 | 2 | 1 | 1 |
+| Dijagram obrazaca | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| Opis projekta | 2 | 0 | 1 | 0 | 1 | 2 | 2 |
+| Arhitektura i dizajn sustava | 4 | 1 | 2 | 1 | 1 | 7 | 2 |
+| Baza podataka | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
+| Opis baze podataka | 0 | 0 | 2 | 0 | 0 | 0 | 0 |
+| Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dijagram aktivnosti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Korištene tehnologije i alati | 4 | 1 | 2 | 1 | 0 | 5 | 2 |
+| Ispitivanje programskog rješenja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dijagram razmještaja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Upute za puštanje u pogon | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dnevnik sastajanja | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
+| Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Popis literature | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Izrada aplikacije | 4 | 1 | 0 | 0 | 0 | 5 | 1 |
+| Izrada baze podataka | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
+| Spajanje s bazom podataka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
 
 
 # Dijagram pregleda promjena 
