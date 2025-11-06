@@ -37,7 +37,14 @@ TO DO
 * Teme sastanka:
 > * dogovor oko izgleda korisničkog sučelja
 > * raspisivanje prvih zahtjeva
-
+6. sastanak
+* Datum: 6. studenog 2025.
+* Prisustvovali: Marko Bošnjak, Toni Kapučija, Mihael Rošić
+* Teme sastanka:
+> * detaljniji dogovor oko dodijeljenih zadataka i njihova podjela
+> * pisanje dijela dokumentacije o arhitekturi
+> * napisani issues potrebni za prvu predaju projekta
+> * rad na backendu
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
