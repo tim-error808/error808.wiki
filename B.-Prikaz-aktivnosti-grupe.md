@@ -39,17 +39,35 @@ TO DO
 > * raspisivanje prvih zahtjeva
 6. sastanak
 * Datum: 6. studenog 2025.
-* Prisustvovali: Marko Bošnjak, Toni Kapučija, Mihael Rošić
+* Prisustvovali: Marko Bošnjak, Marin Čikotić, Mihael Rošić
 * Teme sastanka:
 > * detaljniji dogovor oko dodijeljenih zadataka i njihova podjela
 > * pisanje dijela dokumentacije o arhitekturi
 > * napisani issues potrebni za prvu predaju projekta
 > * rad na backendu
+
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+| Zadatak | Rok | Zaduženi | Status |
+|----------|------|-----------|---------|
+| Tema projekta | 10.10.2025. | Cijeli tim | Odrađeno |
+| Dijagrami obrazaca uporabe | 9.11.2025. | Niko Knežević | Nije još odrađeno |
+| Nabrajanje funkcijskih zahtjeva | 28.10.2025. | Niko Knežević | Odrađeno |
+| Planiranje dizajna | 28.10.2025. | Mihael Rošić | Odrađeno |
+| Sekvencijski dijagrami | 9.11.2025. | Niko Knežević | Nije još Odrađeno |
+| Priprema za prezentiranje napretka | 11.11.2025. | Cijeli tim | Nije još odrađeno |
+| Izrada početne stranice | 9.11.2025. | Mihael Rošić | Odrađeno |
+| Spajanje s bazom podataka | 14.11.2024. | Marko Bošnjak, Frane Ćevid | Nije još odrađeno |
+| Dodavanje lokacije korisnika | 9.1.2025. | Mihael Rošić | Odrađeno |
+| Razvoj registracije korisnika | 14.11.2025. | Marko Bošnjak | Nije još odrađeno |
+| Kreiranje sustava za objave društvenih igara | nedefinirano | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
+| Moderatorski sustav | nedefinirano | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
+| Testiranje alfa verzije aplikacije | nedefinirano | Cijeli tim | Nije još odrađeno |
+| Implementacija osnovnih funkcionalnosti alfa verzije | nedefinirano| Cijeli tim | Nije još odrađeno |
+| Implementacija sustava za pretragu objava po filterima | nedefinirano | Marko Bošnjak | Nije još odrađeno |
+| Testiranje dodatnih funkcionalnosti | nedefinirano | Toni Kapučija | Nije još odrađeno |
+| Testiranje finalne verzije aplikacije | nedefinirano | Cijeli tim | Nije još odrađeno |
+| Provjera finalne verzije projekta | nedefinirano | Cijeli tim | Nije još odrađeno |
+
 
 # Tablica aktivnosti
 
