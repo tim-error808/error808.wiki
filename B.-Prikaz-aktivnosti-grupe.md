@@ -62,9 +62,9 @@ TO DO
 | Razvoj registracije korisnika | 14.11.2025. | Marko Bošnjak | Nije još odrađeno |
 | Testiranje osnovne verzije sustava| 14.11.2025. | Toni Kapučija | Nije još odrađeno |
 | Postavljanje aplikacije na poslužitelj | 11.11.2025. | Ivan Žalac, Marko Bošnjak | Nije još odrađeno |
+| Uspostava sustava autentifikacije | 14.11.2025. | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
 | Kreiranje sustava za objave društvenih igara | nedefinirano | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
 | Moderatorski sustav | nedefinirano | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
-| Uspostava sustava autentifikacije | 14.11.2025. | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
 | Testiranje alfa verzije aplikacije | nedefinirano | Cijeli tim | Nije još odrađeno |
 | Implementacija osnovnih funkcionalnosti alfa verzije | nedefinirano| Cijeli tim | Nije još odrađeno |
 | Implementacija sustava za pretragu objava po filterima | nedefinirano | Marko Bošnjak | Nije još odrađeno |
