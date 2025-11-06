@@ -77,7 +77,7 @@ TO DO
 
 | aktivnosti | Marko Bošnjak | Marin Čikotić | Frane Ćevid | Toni Kapučija | Niko Knežević | Mihael Rošić | Ivan Žalac |
 |-------------|-------------|-----------|-------------|------------|-------------|---------------|--------------|
-| Upravljanje projektom | 0 | 0 | 0 | 1 | 5 | 2 | 1 |
+| Upravljanje projektom | 1 | 1 | 1 | 1 | 4 | 2 | 1 |
 | Opis projektnog zadatka | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
 | Funkcionalni zahtjevi | 1 | 1 | 1 | 1 | 2 | 1 | 1 |
 | Dijagram obrazaca | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -101,7 +101,7 @@ TO DO
 | Izrada aplikacije | 4 | 1 | 0 | 0 | 0 | 5 | 1 |
 | Izrada baze podataka | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
 | Spajanje s bazom podataka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 
