@@ -50,10 +50,10 @@ TO DO
 | Zadatak | Rok | Zaduženi | Status |
 |----------|------|-----------|---------|
 | Tema projekta | 10.10.2025. | Cijeli tim | Odrađeno |
-| Dijagrami obrazaca uporabe | 9.11.2025. | Niko Knežević | Nije još odrađeno |
+| Dijagrami obrazaca uporabe | 9.11.2025. | Niko Knežević, Frane Ćevid | Nije još odrađeno |
 | Nabrajanje funkcijskih zahtjeva | 28.10.2025. | Niko Knežević | Odrađeno |
 | Planiranje dizajna | 28.10.2025. | Mihael Rošić | Odrađeno |
-| Sekvencijski dijagrami | 9.11.2025. | Niko Knežević | Nije još Odrađeno |
+| Sekvencijski dijagrami | 9.11.2025. | Niko Knežević, Frane Ćevid | Nije još Odrađeno |
 | Izrada osnove baze podataka sustava | 9.11.2025. | Frane Ćevid | Odrađeno |
 | Priprema za prezentiranje napretka | 11.11.2025. | Cijeli tim | Nije još odrađeno |
 | Izrada početne stranice | 9.11.2025. | Mihael Rošić | Odrađeno |
