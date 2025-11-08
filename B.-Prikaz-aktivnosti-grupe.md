@@ -45,12 +45,19 @@ TO DO
 > * pisanje dijela dokumentacije o arhitekturi
 > * napisani issues potrebni za prvu predaju projekta
 > * rad na backendu
+7. sastanak
+* Datum: 8. studenog 2025.
+* Prisustvovali: Frane Ćevid, Niko Knežević
+* Teme sastanka:
+> * izrada dijagrama obrazaca uporabe
+> * izrada jednog sekvencijskog dijagrama
+> * dogovor oko daljnjih aktivnosti
 
 # Plan rada
 | Zadatak | Rok | Zaduženi | Status |
 |----------|------|-----------|---------|
 | Tema projekta | 10.10.2025. | Cijeli tim | Odrađeno |
-| Dijagrami obrazaca uporabe | 9.11.2025. | Niko Knežević, Frane Ćevid | Nije još odrađeno |
+| Dijagrami obrazaca uporabe | 9.11.2025. | Niko Knežević, Frane Ćevid | Odrađeno |
 | Nabrajanje funkcijskih zahtjeva | 28.10.2025. | Niko Knežević | Odrađeno |
 | Planiranje dizajna | 28.10.2025. | Mihael Rošić | Odrađeno |
 | Sekvencijski dijagrami | 9.11.2025. | Niko Knežević, Frane Ćevid | Nije još Odrađeno |
@@ -80,7 +87,7 @@ TO DO
 | Upravljanje projektom | 1 | 1 | 1 | 1 | 4 | 2 | 1 |
 | Opis projektnog zadatka | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
 | Funkcionalni zahtjevi | 1 | 1 | 1 | 1 | 2 | 1 | 1 |
-| Dijagram obrazaca | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dijagram obrazaca | 0 | 0 | 3 | 0 | 3 | 0 | 0 |
 | Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Opis projekta | 2 | 0 | 1 | 0 | 1 | 2 | 2 |
@@ -102,7 +109,7 @@ TO DO
 | Izrada baze podataka | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
 | Spajanje s bazom podataka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
-| Dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
 
 
 
