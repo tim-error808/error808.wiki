@@ -16,3 +16,4 @@
 |  2.3 | Ispisani detaljni podatci o svakom obrascu uporabe  |Niko Knežević| 6.11.2025. |
 |  4.1 | Ispisana većina stvari o arhitekturi sustava i korištenim tehnologijama  |Niko Knežević| 7.11.2025. |
 |  3.2 | Napravljeni dijagrami obrazaca uporabe |Frane Ćevid, Niko Knežević| 8.11.2025. |
+|  3.3 | Napravljeni prvi sekvencijski dijagram |Frane Ćevid, Niko Knežević| 8.11.2025. |
