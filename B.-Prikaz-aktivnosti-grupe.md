@@ -91,25 +91,25 @@ TO DO
 | Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Opis projekta | 2 | 0 | 1 | 0 | 1 | 2 | 2 |
-| Arhitektura i dizajn sustava | 4 | 1 | 2 | 1 | 1 | 7 | 2 |
+| Arhitektura i dizajn sustava | 4 | 1 | 2 | 1 | 0 | 7 | 2 |
 | Baza podataka | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
-| Opis baze podataka | 0 | 0 | 2 | 0 | 0 | 0 | 0 |
+| Opis baze podataka | 0 | 0 | 3 | 0 | 0 | 0 | 0 |
 | Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dijagram aktivnosti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Korištene tehnologije i alati | 4 | 1 | 2 | 1 | 0 | 5 | 2 |
-| Ispitivanje programskog rješenja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Ispitivanje programskog rješenja | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Dijagram razmještaja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Upute za puštanje u pogon | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dnevnik sastajanja | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Popis literature | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Izrada aplikacije | 4 | 1 | 0 | 0 | 0 | 5 | 1 |
-| Izrada baze podataka | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
-| Spajanje s bazom podataka | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
-| Dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
+| Izrada aplikacije | 6 | 1 | 0 | 0 | 1 | 7 | 1 |
+| Izrada baze podataka | 0 | 0 | 5 | 0 | 0 | 0 | 0 |
+| Spajanje s bazom podataka | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
+| Dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
 
 
 
