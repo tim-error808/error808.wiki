@@ -23,3 +23,4 @@
 |  4.2 | Opisana arhitektura baze podataka |Frane Ćevid| 9.11.2025. |
 |  4.3 | Opisan ostatak arhitekture |Niko Knežević| 9.11.2025. |
 |  README.1 | Napisan je predložak za README |Niko Knežević| 9.11.2025. |
+|  A.1 | Postavljena literatura korištena u izradi dokumentacije |Niko Knežević| 10.11.2025. |
