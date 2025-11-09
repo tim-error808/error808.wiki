@@ -22,3 +22,4 @@
 |  2.4 | Nadodani i ispravljeni funkcijski zahtjevi |Niko Knežević| 9.11.2025. |
 |  4.2 | Opisana arhitektura baze podataka |Frane Ćevid| 9.11.2025. |
 |  4.3 | Opisan ostatak arhitekture |Niko Knežević| 9.11.2025. |
+|  README.1 | Napisan je predložak za README |Niko Knežević| 9.11.2025. |
