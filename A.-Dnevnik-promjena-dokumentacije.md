@@ -20,3 +20,5 @@
 |  3.5 | Uređeni i popravljeni dijagrami obrazaca uporabe |Niko Knežević| 9.11.2025. |
 |  3.6 | Uređeni i popravljeni opisi obrazaca uporabe i njihove veze s funkcijskim zahtjevima |Niko Knežević| 9.11.2025. |
 |  2.4 | Nadodani i ispravljeni funkcijski zahtjevi |Niko Knežević| 9.11.2025. |
+|  4.2 | Opisana arhitektura baze podataka |Frane Ćevid| 9.11.2025. |
+|  4.3 | Opisan ostatak arhitekture |Niko Knežević| 9.11.2025. |
