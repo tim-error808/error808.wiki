@@ -13,7 +13,10 @@
 |  B.5 | Napravljena i ažurirana tablica plana rada  |Niko Knežević| 6.11.2025. |
 |  2.3 | Ažurirani podatci o dionicima  |Niko Knežević| 6.11.2025. |
 |  3.1 | Izrađena tablica obrazaca uporabe  |Niko Knežević| 6.11.2025. |
-|  2.3 | Ispisani detaljni podatci o svakom obrascu uporabe  |Niko Knežević| 6.11.2025. |
+|  3.2 | Ispisani detaljni podatci o svakom obrascu uporabe  |Niko Knežević| 6.11.2025. |
 |  4.1 | Ispisana većina stvari o arhitekturi sustava i korištenim tehnologijama  |Niko Knežević| 7.11.2025. |
-|  3.2 | Napravljeni dijagrami obrazaca uporabe |Frane Ćevid, Niko Knežević| 8.11.2025. |
-|  3.3 | Napravljeni prvi sekvencijski dijagram |Frane Ćevid, Niko Knežević| 8.11.2025. |
+|  3.3 | Napravljeni dijagrami obrazaca uporabe |Frane Ćevid, Niko Knežević| 8.11.2025. |
+|  3.4 | Napravljen prvi sekvencijski dijagram |Frane Ćevid, Niko Knežević| 8.11.2025. |
+|  3.5 | Uređeni i popravljeni dijagrami obrazaca uporabe |Niko Knežević| 9.11.2025. |
+|  3.6 | Uređeni i popravljeni opisi obrazaca uporabe i njihove veze s funkcijskim zahtjevima |Niko Knežević| 9.11.2025. |
+|  2.4 | Nadodani i ispravljeni funkcijski zahtjevi |Niko Knežević| 9.11.2025. |
