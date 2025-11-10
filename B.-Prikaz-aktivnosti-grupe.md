@@ -60,9 +60,9 @@ TO DO
 | Dijagrami obrazaca uporabe | 9.11.2025. | Niko Knežević, Frane Ćevid | Odrađeno |
 | Nabrajanje funkcijskih zahtjeva | 28.10.2025. | Niko Knežević | Odrađeno |
 | Planiranje dizajna | 28.10.2025. | Mihael Rošić | Odrađeno |
-| Sekvencijski dijagrami | 9.11.2025. | Marko Bošnjak, Niko Knežević, Frane Ćevid | Nije još Odrađeno |
+| Sekvencijski dijagrami | 9.11.2025. | Marko Bošnjak, Niko Knežević, Frane Ćevid | Nije još odrađeno |
 | Izrada osnove baze podataka sustava | 9.11.2025. | Frane Ćevid | Odrađeno |
-| Priprema za prezentiranje napretka | 11.11.2025. | Cijeli tim | Nije još odrađeno |
+| Priprema za prezentiranje napretka | 11.11.2025. | Cijeli tim | Odrađeno |
 | Izrada početne stranice | 9.11.2025. | Mihael Rošić | Odrađeno |
 | Spajanje s bazom podataka | 14.11.2025. | Marko Bošnjak, Frane Ćevid | Nije još odrađeno |
 | Dodavanje lokacije korisnika | 9.1.2025. | Mihael Rošić | Odrađeno |
@@ -84,32 +84,32 @@ TO DO
 
 | aktivnosti | Marko Bošnjak | Marin Čikotić | Frane Ćevid | Toni Kapučija | Niko Knežević | Mihael Rošić | Ivan Žalac |
 |-------------|-------------|-----------|-------------|------------|-------------|---------------|--------------|
-| Upravljanje projektom | 1 | 1 | 1 | 1 | 4 | 2 | 1 |
+| Upravljanje projektom | 1 | 1 | 1 | 1 | 4 | 2 | 3 |
 | Opis projektnog zadatka | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
-| Funkcionalni zahtjevi | 1 | 1 | 1 | 1 | 2 | 1 | 1 |
-| Dijagram obrazaca | 0 | 0 | 3 | 0 | 3 | 0 | 0 |
+| Funkcionalni zahtjevi | 1 | 1 | 1 | 1 | 2 | 1 | 5 |
+| Dijagram obrazaca | 0 | 0 | 3 | 0 | 3 | 0 | 1 |
 | Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Opis projekta | 2 | 0 | 1 | 0 | 1 | 2 | 2 |
-| Arhitektura i dizajn sustava | 4 | 1 | 2 | 1 | 0 | 7 | 2 |
-| Baza podataka | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
-| Opis baze podataka | 0 | 0 | 3 | 0 | 0 | 0 | 0 |
+| Arhitektura i dizajn sustava | 7 | 1 | 2 | 1 | 0 | 7 | 2 |
+| Baza podataka | 1 | 0 | 6 | 0 | 0 | 0 | 0 |
+| Opis baze podataka | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
 | Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dijagram stanja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dijagram aktivnosti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Korištene tehnologije i alati | 4 | 1 | 2 | 1 | 0 | 5 | 2 |
-| Ispitivanje programskog rješenja | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Korištene tehnologije i alati | 4 | 1 | 2 | 1 | 0 | 5 | 5 |
+| Ispitivanje programskog rješenja | 3 | 0 | 0 | 3 | 3 | 0 | 2 |
 | Dijagram razmještaja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Upute za puštanje u pogon | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Upute za puštanje u pogon | 2 | 0 | 0 | 0 | 0 | 0 | 3 |
 | Dnevnik sastajanja | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | Zaključak i budući rad | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Popis literature | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Izrada aplikacije | 6 | 1 | 0 | 0 | 1 | 7 | 1 |
+| Popis literature | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| Izrada aplikacije | 6 | 1 | 0 | 0 | 1 | 10 | 1 |
 | Izrada baze podataka | 0 | 0 | 5 | 0 | 0 | 0 | 0 |
-| Spajanje s bazom podataka | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
-| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
-| Dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
+| Spajanje s bazom podataka | 2 | 0 | 2 | 0 | 0 | 2 | 0 |
+| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
+| Dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 5 | 0 | 0 |
 
 
 
