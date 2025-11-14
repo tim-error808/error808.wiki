@@ -1,5 +1,3 @@
-Kontinuirano osvježavanje
-Popisati sve reference i literaturu koja je pomogla pri ostvarivanju projekta.
 1. Programsko inženjerstvo, FER ZEMRIS, http://www.fer.hr/predmet/proinz
 
 2. The Original “Buy, Sell & Trade” Boardgame Group – Facebook. Dostupno: [https://www.facebook.com/groups/boardgameexchange/](https://www.facebook.com/groups/boardgameexchange/) (20. listopad 2025.).
