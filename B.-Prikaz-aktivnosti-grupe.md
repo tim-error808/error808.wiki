@@ -59,25 +59,30 @@ TO DO
 > * povezivanje dijelova sustava
 > * testiranje funkcionalnosti
 > * priprema pitanja za termin laboratorijske vježbe
+9. sastanak
+* Datum: 14. studenog 2025.
+* Prisustvovali: Marko Bošnjak, Toni Kapučija
+* Teme sastanka:
+> * testiranje implememntacije
+> * popravljanje korištenja OAtuh 2.0-a
 
 
 # Plan rada
 | Zadatak | Rok | Zaduženi | Status |
 |----------|------|-----------|---------|
 | Tema projekta | 10.10.2025. | Cijeli tim | Odrađeno |
-| Dijagrami obrazaca uporabe | 9.11.2025. | Niko Knežević, Frane Ćevid | Odrađeno |
+| Dijagrami obrazaca uporabe | 9.11.2025. | Niko Knežević, Frane Ćevid, Ivan Žalac | Odrađeno |
 | Nabrajanje funkcijskih zahtjeva | 28.10.2025. | Niko Knežević | Odrađeno |
 | Planiranje dizajna | 28.10.2025. | Mihael Rošić | Odrađeno |
-| Sekvencijski dijagrami | 9.11.2025. | Marko Bošnjak, Niko Knežević, Frane Ćevid | Nije još odrađeno |
+| Sekvencijski dijagrami | 9.11.2025. | Marko Bošnjak, Niko Knežević, Frane Ćevid, Ivan Žalac | Odrađeno |
 | Izrada osnove baze podataka sustava | 9.11.2025. | Frane Ćevid | Odrađeno |
 | Priprema za prezentiranje napretka | 11.11.2025. | Cijeli tim | Odrađeno |
 | Izrada početne stranice | 9.11.2025. | Mihael Rošić | Odrađeno |
 | Spajanje s bazom podataka | 14.11.2025. | Marko Bošnjak, Frane Ćevid | Nije još odrađeno |
-| Dodavanje lokacije korisnika | 9.1.2025. | Mihael Rošić | Odrađeno |
 | Razvoj registracije korisnika | 14.11.2025. | Marko Bošnjak | Nije još odrađeno |
-| Testiranje osnovne verzije sustava| 14.11.2025. | Toni Kapučija | Nije još odrađeno |
-| Postavljanje aplikacije na poslužitelj | 11.11.2025. | Ivan Žalac, Marko Bošnjak | Nije još odrađeno |
-| Uspostava sustava autentifikacije | 14.11.2025. | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
+| Testiranje osnovne verzije sustava| 14.11.2025. | Toni Kapučija | Odrađeno |
+| Postavljanje aplikacije na poslužitelj | 11.11.2025. | Ivan Žalac, Marko Bošnjak | Odrađeno |
+| Uspostava sustava autentifikacije | 14.11.2025. | Marko Bošnjak, Marin Čikotić | Odrađeno |
 | Kreiranje sustava za objave društvenih igara | nedefinirano | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
 | Moderatorski sustav | nedefinirano | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
 | Testiranje alfa verzije aplikacije | nedefinirano | Cijeli tim | Nije još odrađeno |
@@ -96,7 +101,7 @@ TO DO
 | Opis projektnog zadatka | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
 | Funkcionalni zahtjevi | 1 | 1 | 1 | 1 | 2 | 1 | 5 |
 | Dijagram obrazaca | 0 | 0 | 3 | 0 | 3 | 0 | 1 |
-| Sekvencijski dijagrami | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Sekvencijski dijagrami | 0 | 0 | 1 | 0 | 2 | 0 | 2 |
 | Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | Opis projekta | 2 | 0 | 1 | 0 | 1 | 2 | 2 |
 | Arhitektura i dizajn sustava | 7 | 1 | 2 | 1 | 0 | 7 | 2 |
@@ -107,7 +112,7 @@ TO DO
 | Dijagram aktivnosti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dijagram komponenti | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Korištene tehnologije i alati | 4 | 1 | 2 | 1 | 0 | 5 | 5 |
-| Ispitivanje programskog rješenja | 3 | 0 | 0 | 3 | 3 | 0 | 2 |
+| Ispitivanje programskog rješenja | 3 | 0 | 0 | 5 | 0 | 0 | 2 |
 | Dijagram razmještaja | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Upute za puštanje u pogon | 2 | 0 | 0 | 0 | 0 | 0 | 3 |
 | Dnevnik sastajanja | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
