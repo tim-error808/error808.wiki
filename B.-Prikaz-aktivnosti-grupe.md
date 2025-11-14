@@ -79,7 +79,7 @@ TO DO
 | Priprema za prezentiranje napretka | 11.11.2025. | Cijeli tim | Odrađeno |
 | Izrada početne stranice | 9.11.2025. | Mihael Rošić | Odrađeno |
 | Spajanje s bazom podataka | 14.11.2025. | Marko Bošnjak, Frane Ćevid | Odrađeno|
-| Razvoj registracije korisnika | 14.11.2025. | Marko Bošnjak | Nije još odrađeno |
+| Razvoj registracije korisnika | 14.11.2025. | Marko Bošnjak | Odrađeno|
 | Testiranje osnovne verzije sustava| 14.11.2025. | Toni Kapučija | Odrađeno |
 | Postavljanje aplikacije na poslužitelj | 11.11.2025. | Ivan Žalac, Marko Bošnjak | Odrađeno |
 | Uspostava sustava autentifikacije | 14.11.2025. | Marko Bošnjak, Marin Čikotić | Odrađeno |
