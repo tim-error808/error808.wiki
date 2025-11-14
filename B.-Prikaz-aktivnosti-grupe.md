@@ -83,7 +83,8 @@ TO DO
 | Testiranje osnovne verzije sustava| 14.11.2025. | Toni Kapučija | Odrađeno |
 | Postavljanje aplikacije na poslužitelj | 11.11.2025. | Ivan Žalac, Marko Bošnjak | Odrađeno |
 | Uspostava sustava autentifikacije | 14.11.2025. | Marko Bošnjak, Marin Čikotić | Odrađeno |
-| Kreiranje sustava za objave društvenih igara | nedefinirano | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
+| Kreiranje sustava za objave društvenih igara | nedefinirano | Marko Bošnjak, Marin Čikotić | Odrađeno |
+| Funkcionalnost filtera igara | 14.11.2025. | Marko Bošnjak, Toni Čikotić | Nije još odrađeno |
 | Moderatorski sustav | nedefinirano | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
 | Testiranje alfa verzije aplikacije | nedefinirano | Cijeli tim | Nije još odrađeno |
 | Implementacija osnovnih funkcionalnosti alfa verzije | nedefinirano| Cijeli tim | Nije još odrađeno |
