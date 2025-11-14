@@ -78,7 +78,7 @@ TO DO
 | Izrada osnove baze podataka sustava | 9.11.2025. | Frane Ćevid | Odrađeno |
 | Priprema za prezentiranje napretka | 11.11.2025. | Cijeli tim | Odrađeno |
 | Izrada početne stranice | 9.11.2025. | Mihael Rošić | Odrađeno |
-| Spajanje s bazom podataka | 14.11.2025. | Marko Bošnjak, Frane Ćevid | Nije još odrađeno |
+| Spajanje s bazom podataka | 14.11.2025. | Marko Bošnjak, Frane Ćevid | Odrađeno|
 | Razvoj registracije korisnika | 14.11.2025. | Marko Bošnjak | Nije još odrađeno |
 | Testiranje osnovne verzije sustava| 14.11.2025. | Toni Kapučija | Odrađeno |
 | Postavljanje aplikacije na poslužitelj | 11.11.2025. | Ivan Žalac, Marko Bošnjak | Odrađeno |
