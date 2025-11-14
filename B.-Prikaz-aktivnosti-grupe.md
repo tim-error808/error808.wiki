@@ -52,6 +52,14 @@ TO DO
 > * izrada dijagrama obrazaca uporabe
 > * izrada jednog sekvencijskog dijagrama
 > * dogovor oko daljnjih aktivnosti
+8. sastanak
+* Datum: 10. studenog 2025.
+* Prisustvovali: Marko Bošnjak, Toni Kapučija, Mihael Rošić
+* Teme sastanka:
+> * povezivanje dijelova sustava
+> * testiranje funkcionalnosti
+> * priprema pitanja za termin laboratorijske vježbe
+
 
 # Plan rada
 | Zadatak | Rok | Zaduženi | Status |
