@@ -24,4 +24,5 @@
 |  4.3 | Opisan ostatak arhitekture |Niko Knežević| 9.11.2025. |
 |  README.1 | Napisan je predložak za README |Niko Knežević| 9.11.2025. |
 |  A.1 | Postavljena literatura korištena u izradi dokumentacije |Niko Knežević| 10.11.2025. |
-|  3.7 | Napravljen ostatak sekvencsijskih dijagrama |Niko Knežević| 10.11.2025. |
+|  3.7 | Napravljen ostatak sekvencijskih dijagrama |Niko Knežević, Ivan Žalac| 10.11.2025. |
+|  B.6 | Opisani problemi rada na projektu |Niko Knežević| 05.01.2026. |
