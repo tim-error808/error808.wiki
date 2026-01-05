@@ -63,8 +63,15 @@ TO DO
 * Datum: 14. studenog 2025.
 * Prisustvovali: Marko Bošnjak, Toni Kapučija
 * Teme sastanka:
-> * testiranje implememntacije
+> * testiranje implementacije
 > * popravljanje korištenja OAtuh 2.0-a
+10. sastanak
+* Datum: 10. prosinca 2025.
+* Prisustvovali: Marko Bošnjak, Marin Čikotić, Toni Kapučija, Niko Knežević, Mihael Rošić
+* Teme sastanka:
+> * osvrt na odrađene segmente
+> * planiranje daljnjeg rada
+> * podjela zadataka drugog ciklusa članovima tima
 
 
 # Plan rada
@@ -85,13 +92,13 @@ TO DO
 | Uspostava sustava autentifikacije | 14.11.2025. | Marko Bošnjak, Marin Čikotić | Odrađeno |
 | Kreiranje sustava za objave društvenih igara | nedefinirano | Marko Bošnjak, Marin Čikotić | Odrađeno |
 | Funkcionalnost filtera igara | 14.11.2025. | Marko Bošnjak, Toni Čikotić | Nije još odrađeno |
-| Moderatorski sustav | nedefinirano | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
-| Testiranje alfa verzije aplikacije | nedefinirano | Cijeli tim | Nije još odrađeno |
-| Implementacija osnovnih funkcionalnosti alfa verzije | nedefinirano| Cijeli tim | Nije još odrađeno |
-| Implementacija sustava za pretragu objava po filterima | nedefinirano | Marko Bošnjak | Nije još odrađeno |
-| Testiranje dodatnih funkcionalnosti | nedefinirano | Toni Kapučija | Nije još odrađeno |
-| Testiranje finalne verzije aplikacije | nedefinirano | Cijeli tim | Nije još odrađeno |
-| Provjera finalne verzije projekta | nedefinirano | Cijeli tim | Nije još odrađeno |
+| Moderatorski sustav | 13.01.2026. | Marko Bošnjak, Marin Čikotić | Nije još odrađeno |
+| Testiranje alfa verzije aplikacije | 13.01.2026. | Cijeli tim | Nije još odrađeno |
+| Implementacija osnovnih funkcionalnosti alfa verzije | 13.01.2026. | Cijeli tim | Nije još odrađeno |
+| Implementacija sustava za pretragu objava po filterima | 13.01.2026. | Marko Bošnjak | Nije još odrađeno |
+| Testiranje dodatnih funkcionalnosti | 13.01.2026. | Toni Kapučija | Nije još odrađeno |
+| Testiranje finalne verzije aplikacije | 13.01.2026. | Cijeli tim | Nije još odrađeno |
+| Provjera finalne verzije projekta | 13.01.2026. | Cijeli tim | Nije još odrađeno |
 
 
 # Tablica aktivnosti
@@ -136,8 +143,41 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Tijekom rada na projektu pojavili su se neki problemi od kojih su neki bili očekivani, a neki pomalo neočekivani.
+Ovo je opis najznačajnijih problema kod kojih se naišlo tijekom razvoja projekta i načina na koji su riješeni:
+
+### Rokovi
+
+Opis: najveći problem koji se pojavljivao tijekom razvoja bio je praćenje rokova i sustizanje potrebnih zadataka na vrijeme.
+
+Primjeri: razvoj potrebnih funkcionalnosti do prve predaje projekta i razvoj funkcionalnosti te testiranje sustava do roka za predstavljanje alfa verzije aplikacije. 
+
+Rješenja: pokušaj što kvalitetnije podjele zadataka među članovima tima kako bi se sve dovršilo na vrijeme tako da svako preuzme odgovornost za svoju ulogu
+
+### Pronalazak vremena za rad
+
+Opis: svi članovi tima imaju obaveza nevezanih za projekt i ponekad je bilo teško pronaći dovoljno vremena za razvoj aplikacije.
+
+Primjeri: balansiranje uloženog vremena rada na projektu s učenjem, rješavanjem laboratorijskih vježbi i pisanjem drugih projekata (projekt R i slično).
+
+Rješenja: kontinuirana komunikacija sa svim članovima tima kako bi se znalo koliki se napredak može očekivati od pojedinca u određenom vremenskom periodu.
+
+### Greške u odrađenom poslu
+
+Opis: prilikom bilo kakvog rada znaju se dogoditi neočekivane greške koje zahtijevaju ispravak nečeg već napravljenog
+
+Primjer: greška prilikom spajanja baze podataka s backendom
+
+Rješenje: ponovni rad na stvari koja je izazvala problem i detaljan pregled greške kako bi se ustanovilo što ju uzrokuje
+
+### Razumijevanje zahtjeva
+
+Opis: tijekom rada pojavljivali se se problemi razmijevanja zahtjeva aplikacije, što uzrokuje zastoj u radu jer se ne može nastaviti dok se ne razjasni što se očekuje od pojedinog segmenta sustava.
+
+Primjer: nedovoljno razumljiv opis načina na koji treba raditi sustav geolociranja.
+
+Rješenja: kontultacije s asistentom uživo ili putem maila s unaprijed pripremljenim pitanjima svih članova grupe, ali samo kad se utvrdi da niti jedan član tima ne razumije zahtjeve
+
+
 
 
