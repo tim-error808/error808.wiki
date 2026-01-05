@@ -152,7 +152,7 @@ Opis: najveći problem koji se pojavljivao tijekom razvoja bio je praćenje roko
 
 Primjeri: razvoj potrebnih funkcionalnosti do prve predaje projekta i razvoj funkcionalnosti te testiranje sustava do roka za predstavljanje alfa verzije aplikacije. 
 
-Rješenja: pokušaj što kvalitetnije podjele zadataka među članovima tima kako bi se sve dovršilo na vrijeme tako da svako preuzme odgovornost za svoju ulogu
+Rješenja: pokušaj što kvalitetnije podjele zadataka među članovima tima kako bi se sve dovršilo na vrijeme tako da svatko preuzme odgovornost za svoju ulogu
 
 ### Pronalazak vremena za rad
 
@@ -164,11 +164,11 @@ Rješenja: kontinuirana komunikacija sa svim članovima tima kako bi se znalo ko
 
 ### Greške u odrađenom poslu
 
-Opis: prilikom bilo kakvog rada znaju se dogoditi neočekivane greške koje zahtijevaju ispravak nečeg već napravljenog
+Opis: prilikom bilo kakvog rada znaju se dogoditi neočekivane greške koje zahtijevaju ispravak nečeg već napravljenog.
 
-Primjer: greška prilikom spajanja baze podataka s backendom
+Primjer: greška prilikom spajanja baze podataka s backendom.
 
-Rješenje: ponovni rad na stvari koja je izazvala problem i detaljan pregled greške kako bi se ustanovilo što ju uzrokuje
+Rješenje: ponovni rad na stvari koja je izazvala problem i detaljan pregled greške kako bi se ustanovilo što ju uzrokuje.
 
 ### Razumijevanje zahtjeva
 
@@ -176,7 +176,7 @@ Opis: tijekom rada pojavljivali se se problemi razmijevanja zahtjeva aplikacije,
 
 Primjer: nedovoljno razumljiv opis načina na koji treba raditi sustav geolociranja.
 
-Rješenja: kontultacije s asistentom uživo ili putem maila s unaprijed pripremljenim pitanjima svih članova grupe, ali samo kad se utvrdi da niti jedan član tima ne razumije zahtjeve
+Rješenja: kontultacije s asistentom uživo ili putem maila s unaprijed pripremljenim pitanjima svih članova grupe, ali samo kad se utvrdi da niti jedan član tima ne razumije zahtjeve.
 
 
 
