@@ -26,3 +26,5 @@
 |  A.1 | Postavljena literatura korištena u izradi dokumentacije |Niko Knežević| 10.11.2025. |
 |  3.7 | Napravljen ostatak sekvencijskih dijagrama |Niko Knežević, Ivan Žalac| 10.11.2025. |
 |  B.6 | Opisani problemi rada na projektu |Niko Knežević| 05.01.2026. |
+|  4.4 | Izrađen dijagram stanja |Niko Knežević| 09.01.2026. |
+|  4.5 | Izrađen dijagram aktivnosti |Niko Knežević| 10.01.2026. |
