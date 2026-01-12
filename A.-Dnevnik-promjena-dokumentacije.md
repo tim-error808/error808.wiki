@@ -28,3 +28,5 @@
 |  B.6 | Opisani problemi rada na projektu |Niko Knežević| 05.01.2026. |
 |  4.4 | Izrađen dijagram stanja |Niko Knežević| 09.01.2026. |
 |  4.5 | Izrađen dijagram aktivnosti |Niko Knežević| 10.01.2026. |
+|  5.1 | Izrađen dijagram komponenata i dijagram razmještaja | Frane Ćevid | 11.01.2026. |
+|  8.1 | Izrađen glavni dio uputa za puštanje u pogon | Ivan Žalac| 12.01.2026. |
