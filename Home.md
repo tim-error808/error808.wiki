@@ -1,9 +1,9 @@
 # Programsko inženjerstvo ak.god 2025./2026.
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
-# Naziv projekta
+# PlayTrade
 
-#### Tim: <TG04.3>
+#### Tim: TG04.3
 #### Ime tima: error808
 
 #### Nastavnik: Vlado Sruk
