@@ -32,5 +32,6 @@
 |  8.1 | Izrađen glavni dio uputa za puštanje u pogon | Ivan Žalac| 12.01.2026. |
 |  6.1 | Izrađen dio wiki dokumentacije o testovima | Toni Kapučija | 12.01.2026 |
 |  B.6 | Ažuriranje aktivnosti i postavljanje grafova | Niko Knežević | 23.01.2026. |
+|  6.2 | Ažuriranje wiki dokumentacije o testovima | Toni Kapučija | 23.01.2026. |
 
 _Napomena : u tablici nisu navedene promjene dokumentacije nasatale u ovom poglavlju_
