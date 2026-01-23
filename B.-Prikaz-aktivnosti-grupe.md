@@ -136,10 +136,12 @@ TO DO
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+_Slika B.1_ Commitovi tijekom vremena
+<img width="891" height="345" alt="image" src="https://github.com/user-attachments/assets/b2859732-e221-4f48-b7cf-f75a8d7b99ef" />
+
+_Slika B.2_ Commitovi po članu tima
+<img width="899" height="688" alt="image" src="https://github.com/user-attachments/assets/f0fadd64-5800-4e27-8a01-ffd563d2623f" />
+
 
 # Kjučni izazovi i rješenja
 
