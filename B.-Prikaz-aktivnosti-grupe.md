@@ -97,39 +97,39 @@ TO DO
 | Implementacija osnovnih funkcionalnosti alfa verzije | 13.01.2026. | Cijeli tim | Odrađeno |
 | Implementacija sustava za pretragu objava po filterima | 13.01.2026. | Marko Bošnjak | Odrađeno |
 | Testiranje dodatnih funkcionalnosti | 13.01.2026. | Toni Kapučija | Odrađeno |
-| Testiranje finalne verzije aplikacije | 13.01.2026. | Cijeli tim | Nije još odrađeno |
-| Provjera finalne verzije projekta | 13.01.2026. | Cijeli tim | Nije još odrađeno |
+| Testiranje finalne verzije aplikacije | 23.01.2026. | Cijeli tim | Odrađeno |
+| Provjera finalne verzije projekta | 23.01.2026. | Cijeli tim | Odrađeno |
 
 
 # Tablica aktivnosti
 
 | aktivnosti | Marko Bošnjak | Marin Čikotić | Frane Ćevid | Toni Kapučija | Niko Knežević | Mihael Rošić | Ivan Žalac |
 |-------------|-------------|-----------|-------------|------------|-------------|---------------|--------------|
-| Upravljanje projektom | 2 | 3 | 2 | 2 | 4 | 3 | 4 |
+| Upravljanje projektom | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
 | Opis projektnog zadatka | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
 | Funkcionalni zahtjevi | 1 | 1 | 1 | 1 | 2 | 1 | 5 |
 | Dijagram obrazaca | 0 | 0 | 3 | 0 | 3 | 0 | 1 |
 | Sekvencijski dijagrami | 0 | 0 | 1 | 0 | 2 | 0 | 2 |
-| Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
-| Opis projekta | 2 | 0 | 1 | 0 | 1 | 2 | 2 |
-| Arhitektura i dizajn sustava | 12 | 3 | 2 | 2 | 0 | 12 | 6 |
-| Baza podataka | 1 | 0 | 6 | 0 | 0 | 0 | 0 |
+| Opis ostalih zahtjeva | 0 | 0 | 0 | 0 | 1 | 0 | 2 |
+| Opis projekta | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
+| Arhitektura i dizajn sustava | 18 | 3 | 3 | 3 | 0 | 12 | 7 |
+| Baza podataka | 2 | 1 | 6 | 0 | 0 | 0 | 0 |
 | Opis baze podataka | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
 | Dijagram razreda | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dijagram stanja | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | Dijagram aktivnosti | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | Dijagram komponenti | 0 | 0 | 2 | 0 | 0 | 0 | 0 |
-| Korištene tehnologije i alati | 4 | 1 | 2 | 1 | 0 | 5 | 5 |
-| Ispitivanje programskog rješenja | 3 | 0 | 0 | 5 | 0 | 0 | 2 |
+| Korištene tehnologije i alati | 4 | 5 | 4 | 4 | 0 | 4 | 5 |
+| Ispitivanje programskog rješenja | 3 | 2 | 0 | 10 | 0 | 0 | 2 |
 | Dijagram razmještaja | 0 | 0 | 2 | 0 | 0 | 0 | 0 |
 | Upute za puštanje u pogon | 2 | 0 | 0 | 0 | 0 | 0 | 6 |
 | Dnevnik sastajanja | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
 | Zaključak i budući rad | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | Popis literature | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
-| Izrada aplikacije | 15 | 3 | 1 | 2 | 0 | 15 | 4 |
+| Izrada aplikacije | 15 | 5 | 5 | 5 | 0 | 15 | 5 |
 | Izrada baze podataka | 0 | 0 | 5 | 0 | 0 | 0 | 0 |
-| Spajanje s bazom podataka | 2 | 0 | 2 | 0 | 0 | 2 | 0 |
-| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 3 | 0 | 0 |
+| Spajanje s bazom podataka | 3 | 0 | 3 | 0 | 0 | 3 | 0 |
+| Dokumentiranje plana projekta i uključenosti | 0 | 0 | 0 | 0 | 2 | 0 | 0 |
 | Dokumentacija specifikacije obrazaca uporabe | 0 | 0 | 0 | 0 | 5 | 0 | 0 |
 
 
